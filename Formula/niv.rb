@@ -1,16 +1,16 @@
 class Niv < Formula
   desc "Keep a folder of notes in sync with a Niv Space, end-to-end encrypted"
   homepage "https://niv.md"
-  version "0.2.55"
+  version "0.2.56"
 
   on_macos do
     on_arm do
-      url "https://releases.niv.md/niv/0.2.55/niv-0.2.55-darwin-arm64"
-      sha256 "8585c86b0178915d6b066322912058248ef851d8c9c0a19f327d6eb5515a179c"
+      url "https://releases.niv.md/niv/0.2.56/niv-0.2.56-darwin-arm64"
+      sha256 "d5794c56a7c5ef8c2507fecd28621b5edfe2be5201e435d7480573ca9af4057d"
     end
     on_intel do
-      url "https://releases.niv.md/niv/0.2.55/niv-0.2.55-darwin-x64"
-      sha256 "8ba4040ef77b277c3732263e0ca0e01556499ffa4dda71a5808e8a9b13d5bc67"
+      url "https://releases.niv.md/niv/0.2.56/niv-0.2.56-darwin-x64"
+      sha256 "01ac0986c176f7fe9c7e159c512cf818534e3d96c67a76532d0ceeb9ec8298f5"
     end
   end
 
